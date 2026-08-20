@@ -1,0 +1,78 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>Little Surprise for Mom</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffd6e7, #fff1f7);
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            background: #d63384;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b52b70;
+        }
+
+        #surprise {
+            display: none;
+            margin-top: 30px;
+            font-size: 24px;
+            color: #c2185b;
+        }
+
+        .heart {
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>💐 A Little Surprise for Mom 💐</h1>
+
+    <p>Mom, I have something special for you...</p>
+
+    <button onclick="showSurprise()">Click for Your Surprise 🎁</button>
+
+    <div id="surprise">
+        <div class="heart">❤️ 💕 ❤️</div>
+        <h2>Thank You, Mom! 🌷</h2>
+        <p>
+            You are my biggest support, my happiness,
+            and one of the most special people in my life. 🥰
+            may your birthday be filled with happiness,love, and beutiful moments.
+            and love you forver, Mom!
+        </p>
+        <p><b>I love you, Mom! ❤️</b></p>
+        <div class="heart">🌸 🌹 🌸</div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById("surprise").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
